@@ -3,9 +3,9 @@
 import os
 
 LINE = (
-    "Sorry about the breakup. I'll swing by Saturday and fix that "
+    "Sorry about the breakup. Swinging by Saturday to fix the "
     "wobbly porch step. Bringing the good drill. "
-    "We don't have to talk about it."
+    "We don't have to talk about it. Checking your oil too."
 )
 
 
